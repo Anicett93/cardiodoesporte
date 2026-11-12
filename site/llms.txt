@@ -1,0 +1,39 @@
+# Dr. Andres Di Leoni Ferrari · Cardiologia para atletas
+
+> Site do Dr. Andres Di Leoni Ferrari, médico cardiologista (CRM-RS 30226) em Porto Alegre, RS, que atende atletas amadores e profissionais e praticantes de exercício. Atendimento particular no Hospital São Lucas da PUCRS.
+
+O conteúdo do site é informativo e não substitui a consulta médica.
+
+## Atuação
+
+- Avaliação cardiológica pré-participação esportiva: histórico, exame físico e eletrocardiograma interpretado com critérios para atletas.
+- Exames sob esforço quando indicados: teste ergométrico e teste ergoespirométrico (VO2, limiares ventilatórios e zonas de treino).
+- Investigação de sintomas no exercício: dor no peito, falta de ar desproporcional, palpitações, tontura e desmaio.
+- Diferenciação entre coração de atleta e cardiomiopatia.
+- Arritmias em atletas, incluindo fibrilação atrial em atletas de resistência.
+- Retorno ao esporte depois de miocardite, COVID-19 ou evento cardíaco.
+
+## Formação
+
+- Graduação em medicina no Uruguai.
+- Doutorado em cardiologia, Instituto Dante Pazzanese de Cardiologia.
+- Especialização em cardiologia (AMB/SBC) e em clínica médica (AMB/SBCM).
+- Residência em emergência clínica, Hospital de Pronto Socorro de Porto Alegre.
+
+## Atendimento
+
+- Hospital São Lucas da PUCRS: Av. Ipiranga, 6690, Jardim Botânico, Porto Alegre/RS, CEP 90610-000. Atendimento particular, sem convênios.
+
+## Conteúdos
+
+- [Avaliação pré-participação: o check-up cardiológico do atleta](https://SITE_URL/avaliacao-pre-participacao-esportiva.html): o que entra na consulta, quando pedir exames e com que frequência repetir.
+- [Morte súbita no esporte: o que se sabe e como prevenir](https://SITE_URL/morte-subita-no-esporte.html): frequência, causas, sinais de alerta, reanimação e desfibrilador.
+- [Coração de atleta: quando a adaptação ao treino é normal](https://SITE_URL/coracao-de-atleta.html): alterações esperadas no eletrocardiograma e no ecocardiograma e diferenciação com cardiomiopatia.
+- [Teste ergoespirométrico: VO2 máximo e zonas de treino](https://SITE_URL/teste-ergoespirometrico.html): o que o exame mede, preparo e uso dos limiares ventilatórios.
+- [Arritmias no atleta](https://SITE_URL/arritmias-no-atleta.html): palpitações, extrassístoles, fibrilação atrial no treino de resistência e quando investigar.
+- [Retorno ao esporte depois de miocardite](https://SITE_URL/retorno-ao-esporte-miocardite.html): afastamento, exames de liberação e estudos com atletas após a COVID-19.
+
+## Outras páginas
+
+- [Página inicial](https://SITE_URL/)
+- [Aviso de privacidade](https://SITE_URL/privacidade.html)

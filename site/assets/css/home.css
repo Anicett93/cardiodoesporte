@@ -67,6 +67,16 @@ h1 { margin: 18px 0 0; font-weight: inherit; }
 .reads-head .t-num { width: 100%; margin: 0; }
 .reads-head h2 { margin: 0; }
 
+.faq-home { background: #fff; padding: 24px var(--gutter) 96px; }
+.faq-home h2 { margin-bottom: 28px; }
+.faq-list { max-width: 860px; border-top: 1px solid var(--line); }
+.faq-list details { border-bottom: 1px solid var(--line); }
+.faq-list summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; padding: 20px 0; font: 600 1.08rem/1.4 var(--font-sans); }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: '+'; font: 400 1.5rem/1 var(--font-mono); color: var(--muted); transition: transform .3s var(--ease); }
+.faq-list details[open] summary::after { transform: rotate(45deg); }
+.faq-list p { margin: 0 0 20px; max-width: 70ch; line-height: 1.7; color: var(--ink-2); }
+
 /* Revelação */
 .rv { opacity: 0; transform: translateY(26px); transition: opacity .9s var(--ease) var(--d, 0ms), transform .9s var(--ease) var(--d, 0ms); }
 .rv.in { opacity: 1; transform: none; }
