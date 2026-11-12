@@ -1,0 +1,13 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuração local do Claude Code (as skills em .claude/skills entram no repo)
+.claude/settings.local.json
+
+# Material interno: fica só local (antes de tornar o repo público, confira que continuam fora)
+/projeto/
+/design/
+/fotos/
+__pycache__/
