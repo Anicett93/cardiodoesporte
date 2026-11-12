@@ -116,6 +116,8 @@ img { max-width: 100%; }
 @media (min-width: 1100px) { .wa-bar { display: none; } }
 
 /* Hub de conteúdos */
+.credits { margin-top: 28px; font-size: .74rem; line-height: 1.6; color: var(--muted); }
+.credits a { color: inherit; }
 .cards { display: grid; gap: 28px 24px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); margin-top: 40px; }
 .card { text-decoration: none; display: block; }
 .card .thumb { aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; background: var(--paper); }
