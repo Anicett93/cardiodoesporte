@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preciso de um cardiologista para treinar? | Dr. Andres Ferrari</title>
+<meta name="description" content="Questionário de 5 perguntas para quem treina ou vai começar: idade, rotina de treino, competição, esporte e sinais de alerta. Mostra quando vale fazer a avaliação cardiológica e por quê.">
+<link rel="canonical" href="https://SITE_URL/preciso-de-avaliacao.html">
+<meta property="og:title" content="Preciso de um cardiologista para treinar?">
+<meta property="og:description" content="5 perguntas para saber quando fazer a avaliação cardiológica do esporte.">
+<meta property="og:image" content="https://SITE_URL/og.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/base.css">
+<script src="assets/js/config.js"></script>
+</head>
+<body>
+<header class="nav is-scrolled">
+  <a class="brand" href="index.html" aria-label="Dr. Andres Ferrari, início">
+    <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#D2F53C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 13h4l2-5 3 10 3-13 2 8h6"/></svg></span>
+    <span class="brand-text"><b>Dr. Andres Ferrari</b><span>Cardiologia · Esporte</span></span>
+  </a>
+  <nav class="nav-links" aria-label="Principal"><a href="conteudos.html">Conteúdos</a><a class="btn btn-primary" href="index.html#agendar" data-wa>Agendar</a></nav>
+</header>
+<main class="page">
+<p class="t-label">Questionário · 5 perguntas · 1 minuto</p>
+<h1>Preciso de um cardiologista para treinar?</h1>
+<p class="lead">Responda sobre a sua idade, a sua rotina de treino e o seu esporte. No fim, você vê se a avaliação cardiológica faz sentido para o seu perfil, qual é o melhor momento para fazê-la e por quê.</p>
+<ul class="quiz-trust" aria-label="Como funciona">
+  <li><b>Sem dados de contato:</b> não pedimos nome, telefone nem e-mail</li>
+  <li><b>Resultado na hora</b>, aqui na tela</li>
+  <li><b>5 perguntas</b>, cerca de 1 minuto</li>
+</ul>
+
+<form class="quiz" id="quiz" novalidate>
+  <div class="quiz-prog" hidden><span class="t-num" id="quiz-passo">Pergunta 1 de 5</span><span class="bar"><i id="quiz-bar"></i></span></div>
+  <fieldset>
+    <legend><span class="t-num">01</span> Qual é a sua idade?</legend>
+    <div class="opts">
+      <label><input type="radio" name="idade" value="menor" required> Menos de 18 anos</label>
+      <label><input type="radio" name="idade" value="18"> 18 a 34 anos</label>
+      <label><input type="radio" name="idade" value="35"> 35 a 49 anos</label>
+      <label><input type="radio" name="idade" value="50"> 50 anos ou mais</label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><span class="t-num">02</span> Como está a sua rotina de exercício hoje?</legend>
+    <div class="opts">
+      <label><input type="radio" name="nivel" value="comecando" required> Parado ou começando agora</label>
+      <label><input type="radio" name="nivel" value="leve"> 1 a 2 vezes por semana</label>
+      <label><input type="radio" name="nivel" value="regular"> 3 a 5 vezes por semana</label>
+      <label><input type="radio" name="nivel" value="alto"> Quase todo dia, ou mais de uma sessão por dia</label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><span class="t-num">03</span> Você compete ou pretende competir?</legend>
+    <div class="opts">
+      <label><input type="radio" name="comp" value="nao" required> Não, treino por saúde ou lazer</label>
+      <label><input type="radio" name="comp" value="pretende"> Ainda não, mas tenho uma prova ou campeonato em vista</label>
+      <label><input type="radio" name="comp" value="amador"> Sim, compito como amador</label>
+      <label><input type="radio" name="comp" value="federado"> Sim, sou federado ou profissional</label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><label for="esporte"><span class="t-num">04</span> Qual é o seu esporte principal?</label></legend>
+    <select id="esporte" name="esporte" required>
+      <option value="">Escolha na lista</option>
+      <optgroup label="Resistência" data-g="resistencia">
+        <option>Corrida de rua</option><option>Maratona ou ultramaratona</option><option>Trail run / corrida de montanha</option>
+        <option>Triathlon</option><option>Duathlon</option><option>Ciclismo de estrada</option><option>Mountain bike</option>
+        <option>Natação</option><option>Águas abertas</option><option>Remo</option><option>Canoagem</option><option>Caminhada / marcha atlética</option>
+      </optgroup>
+      <optgroup label="Esportes coletivos" data-g="coletivos">
+        <option>Futebol</option><option>Futsal</option><option>Futevôlei</option><option>Basquete</option><option>Vôlei</option>
+        <option>Vôlei de praia</option><option>Handebol</option><option>Rúgbi</option><option>Hóquei</option><option>Futebol americano</option>
+      </optgroup>
+      <optgroup label="Raquete" data-g="raquete">
+        <option>Tênis</option><option>Padel</option><option>Beach tennis</option><option>Squash</option><option>Badminton</option><option>Tênis de mesa</option>
+      </optgroup>
+      <optgroup label="Força e potência" data-g="forca">
+        <option>Musculação</option><option>CrossFit / treino funcional</option><option>Levantamento olímpico</option><option>Powerlifting</option>
+        <option>Fisiculturismo</option><option>Calistenia</option><option>Atletismo: velocidade, saltos ou arremessos</option>
+      </optgroup>
+      <optgroup label="Lutas" data-g="lutas">
+        <option>Jiu-jitsu</option><option>Judô</option><option>Boxe</option><option>Muay thai</option><option>MMA</option>
+        <option>Karatê</option><option>Taekwondo</option><option>Luta olímpica</option><option>Esgrima</option>
+      </optgroup>
+      <optgroup label="Água, montanha e aventura" data-g="aventura">
+        <option>Surfe</option><option>Kitesurf / windsurf</option><option>Stand up paddle</option><option>Mergulho</option>
+        <option>Escalada</option><option>Montanhismo / alta altitude</option><option>Esqui / snowboard</option>
+      </optgroup>
+      <optgroup label="Outras modalidades" data-g="outras">
+        <option>Dança</option><option>Pilates / yoga</option><option>Ginástica artística</option><option>Patinação</option>
+        <option>Skate</option><option>Hipismo</option><option>Golfe</option><option>Automobilismo / motociclismo</option>
+        <option value="outro">Outro (escrever)</option>
+      </optgroup>
+    </select>
+    <input class="quiz-outro" id="esporte-outro" name="esporte_outro" type="text" maxlength="60" placeholder="Qual esporte?" aria-label="Qual esporte?" hidden>
+  </fieldset>
+
+  <fieldset>
+    <legend><span class="t-num">05</span> Algum destes vale para você? <small>Marque todos que se aplicam.</small></legend>
+    <div class="opts">
+      <label><input type="checkbox" name="sinal" value="dor"> Dor, aperto ou pressão no peito durante ou logo depois do exercício</label>
+      <label><input type="checkbox" name="sinal" value="ar"> Falta de ar desproporcional ao esforço</label>
+      <label><input type="checkbox" name="sinal" value="palp"> Palpitações, coração disparado ou batimentos falhando</label>
+      <label><input type="checkbox" name="sinal" value="desmaio"> Desmaio, quase desmaio ou tontura forte no exercício</label>
+      <label><input type="checkbox" name="sinal" value="familia"> Parente próximo com morte súbita ou doença do coração antes dos 50 anos</label>
+      <label><input type="checkbox" name="sinal" value="doenca"> Doença do coração conhecida, ou miocardite / COVID-19 com sintomas nos últimos meses</label>
+      <label><input type="checkbox" name="sinal" value="nenhum" data-nenhum> Nenhum destes</label>
+    </div>
+  </fieldset>
+
+  <p class="quiz-erro" id="quiz-erro" role="alert" hidden>Escolha uma opção para continuar.</p>
+  <div class="quiz-nav">
+    <button class="btn btn-ghost" type="button" id="voltar" hidden>Voltar</button>
+    <button class="btn btn-primary" type="button" id="avancar" hidden>Continuar</button>
+    <button class="btn btn-primary" type="submit" id="enviar">Ver meu resultado</button>
+  </div>
+  <p class="quiz-nota">As respostas ficam só no seu navegador. Nada é enviado nem guardado.</p>
+</form>
+
+<!-- Resultados: o JS só mostra os blocos certos. Textos para o Dr. Andres revisar. -->
+<div class="quiz-res" id="resultado" hidden>
+  <p class="t-label">Seu resultado</p>
+
+  <section data-perfil="alerta" hidden>
+    <p class="callout"><strong>Se a dor no peito, a falta de ar ou a tontura estiverem acontecendo agora, pare o exercício e ligue 192 (SAMU).</strong></p>
+    <p class="quando">Momento: agora, antes do próximo treino forte</p>
+    <h2 tabindex="-1">Os sinais que você marcou pedem avaliação antes de seguir treinando</h2>
+    <p>Dor no peito, falta de ar fora do habitual, palpitações e desmaio no esforço são os sintomas que mais pedem investigação em quem treina. Na maioria das vezes a causa não é grave, mas só a avaliação consegue separar o que é benigno do que não é. Até lá, evite treinos intensos e competições.</p>
+    <p>A história de morte súbita ou doença do coração precoce na família também conta, mesmo sem sintoma nenhum: várias doenças hereditárias do coração não dão sinais antes do primeiro problema e aparecem no eletrocardiograma e no ecocardiograma.</p>
+    <p class="leia">Leia também: <a href="morte-subita-no-esporte.html">Morte súbita no esporte</a> · <a href="arritmias-no-atleta.html">Arritmias no atleta</a> · <a href="retorno-ao-esporte-miocardite.html">Retorno ao esporte depois de miocardite</a></p>
+  </section>
+
+  <section data-perfil="menor" hidden>
+    <p class="quando">Momento: antes da temporada ou da entrada no clube</p>
+    <h2 tabindex="-1">Jovem que treina também faz avaliação, com o responsável junto</h2>
+    <p>Em atletas jovens, as causas de problema cardíaco no esporte são diferentes das do adulto: doenças do músculo cardíaco de origem genética, alterações elétricas e anomalias das artérias coronárias. Boa parte delas deixa sinais no eletrocardiograma de repouso, mesmo em quem nunca sentiu nada.</p>
+    <p>A avaliação pré-participação junta a história da família, o exame físico e o eletrocardiograma lido com critérios próprios para atletas. É uma consulta simples, que costuma ser pedida por clubes e federações.</p>
+    <p class="leia">Leia também: <a href="avaliacao-pre-participacao-esportiva.html">Avaliação pré-participação</a> · <a href="coracao-de-atleta.html">Coração de atleta</a></p>
+  </section>
+
+  <section data-perfil="compete" hidden>
+    <p class="quando">Momento: se você nunca fez, essa avaliação já deveria ter acontecido</p>
+    <h2 tabindex="-1">Quem compete deve ter avaliação a cada temporada</h2>
+    <p>Para atletas competitivos, a referência é uma reavaliação cardiológica por temporada ou a cada ano. Competir significa ir perto do limite, e é justamente no esforço máximo que doenças silenciosas do coração costumam se manifestar.</p>
+    <p>Se você nunca passou por uma avaliação, vale marcar antes da próxima prova. Se já fez, ela serve de referência para comparar com os exames seguintes, e o coração de quem treina muito muda com o tempo: muitas dessas mudanças são adaptação normal, e a avaliação ajuda a diferenciar.</p>
+    <p class="leia">Leia também: <a href="avaliacao-pre-participacao-esportiva.html">Avaliação pré-participação</a> · <a href="coracao-de-atleta.html">Coração de atleta</a></p>
+  </section>
+
+  <section data-perfil="vai-competir" hidden>
+    <p class="quando">Momento: agora, antes de montar o ciclo de treino para a prova</p>
+    <h2 tabindex="-1">Antes da primeira prova é o melhor momento</h2>
+    <p>Fazer a avaliação no começo da preparação dá tempo para fazer exames, se forem necessários, e para ajustar o treino sem perder a data da prova. É o mesmo raciocínio dos clubes, que pedem a avaliação antes da temporada, e não no meio dela.</p>
+    <p>Se a sua meta envolve ritmo ou tempo, o teste ergoespirométrico mede o VO2 e os limiares, que viram as suas zonas de treino individuais, em vez de fórmulas de idade.</p>
+    <p class="leia">Leia também: <a href="avaliacao-pre-participacao-esportiva.html">Avaliação pré-participação</a> · <a href="teste-ergoespirometrico.html">Teste ergoespirométrico</a></p>
+  </section>
+
+  <section data-perfil="35" hidden>
+    <p class="quando">Momento: antes de aumentar volume ou intensidade</p>
+    <h2 tabindex="-1">Depois dos 35, o foco da avaliação muda</h2>
+    <p>Depois dos 35 anos, a principal causa de problema cardíaco no esporte passa a ser a doença das artérias coronárias, a mesma do infarto. Pressão alta, colesterol, diabetes, tabagismo e casos de doença coronária precoce na família pesam mais nessa faixa.</p>
+    <p>A avaliação olha esses fatores de risco e, quando indicado, inclui um teste de esforço. É especialmente útil para quem está voltando a treinar depois de anos parado ou quer subir de nível.</p>
+    <p class="leia">Leia também: <a href="morte-subita-no-esporte.html">Morte súbita no esporte</a> · <a href="teste-ergoespirometrico.html">Teste ergoespirométrico</a></p>
+  </section>
+
+  <section data-perfil="comecando" hidden>
+    <p class="quando">Momento: antes de começar, para começar com o pé direito</p>
+    <h2 tabindex="-1">Começar com uma avaliação é começar com o pé direito</h2>
+    <p>Para quem vai começar com exercício leve ou moderado e não tem sintomas, a avaliação não é obrigatória. Ela vale a pena se você tem fatores de risco (pressão alta, colesterol, diabetes, tabagismo), se já tem um objetivo mais puxado em mente, ou se quer começar sabendo a intensidade certa para o seu corpo.</p>
+    <p>Com a avaliação, a progressão do treino deixa de ser no chute: você sabe de onde está partindo e o que observar no caminho.</p>
+    <p class="leia">Leia também: <a href="avaliacao-pre-participacao-esportiva.html">Avaliação pré-participação</a></p>
+  </section>
+
+  <section data-perfil="ativo" hidden>
+    <p class="quando">Momento: quando for aumentar a carga ou mudar de objetivo</p>
+    <h2 tabindex="-1">Você já treina bem: a avaliação ajuda a treinar melhor</h2>
+    <p>Quem treina com regularidade costuma ter um coração adaptado ao esforço, com frequência cardíaca de repouso mais baixa e alterações no eletrocardiograma que são normais em atletas. A avaliação confirma que as mudanças são as esperadas e serve de referência para o futuro.</p>
+    <p>Ela também entra como ferramenta de treino: o teste ergoespirométrico define as suas zonas de treino a partir dos seus limiares, e não de uma fórmula de idade.</p>
+    <p class="leia">Leia também: <a href="coracao-de-atleta.html">Coração de atleta</a> · <a href="teste-ergoespirometrico.html">Teste ergoespirométrico</a></p>
+  </section>
+
+  <h3 id="res-esporte">No seu esporte</h3>
+  <p data-grupo="resistencia" hidden>Treinos longos de resistência deixam marcas esperadas no coração, como frequência cardíaca baixa e aumento das câmaras, que precisam ser diferenciadas de doença. Em atletas com muitos anos de treino de resistência, a fibrilação atrial também parece mais frequente. Para quem treina por ritmo, a ergoespirometria define as zonas com precisão.</p>
+  <p data-grupo="coletivos" hidden>Esportes coletivos alternam tiros, saltos e mudanças de direção, com picos de frequência cardíaca no meio do jogo. A avaliação mostra se o coração responde bem a esses picos. Vale saber também se o seu clube ou quadra tem um desfibrilador por perto.</p>
+  <p data-grupo="raquete" hidden>Tênis, padel e beach tennis misturam pausas com explosões curtas de alta intensidade, e muita gente começa ou volta a jogar depois dos 35. Com o treino intervalado e competitivo, a avaliação ajuda a jogar com mais segurança.</p>
+  <p data-grupo="forca" hidden>Cargas pesadas fazem a pressão arterial subir muito durante o movimento, então pressão controlada é ponto central. Anabolizantes, estimulantes e alguns suplementos pré-treino afetam o coração e o ritmo cardíaco. Conte na consulta tudo o que você usa.</p>
+  <p data-grupo="lutas" hidden>Lutas combinam esforço muito intenso com cortes de peso, desidratação e restrição alimentar antes da pesagem, que sobrecarregam o coração e mexem com o ritmo cardíaco. A avaliação vale antes de campeonatos e ciclos de corte.</p>
+  <p data-grupo="aventura" hidden>Na água, na altitude ou longe de socorro, um mal-estar súbito tem consequências maiores. Mergulho e alta altitude têm exigências cardiológicas próprias, e o frio, a hipóxia e a distância do atendimento entram na avaliação.</p>
+  <p data-grupo="outras" hidden>O que define a avaliação é a intensidade e a frequência com que você pratica. A consulta adapta os exames ao que o seu esporte exige do coração.</p>
+
+  <div class="quiz-cta">
+    <a class="btn btn-volt" href="index.html#agendar" data-wa>Agendar avaliação</a>
+    <button class="btn btn-ghost" type="button" id="refazer">Refazer o questionário</button>
+  </div>
+  <p class="quiz-nota">Resultado informativo, gerado só a partir das suas respostas. Não é diagnóstico e não substitui a consulta médica.</p>
+</div>
+</main>
+<footer class="foot"><div class="foot-inner"><p><strong>Dr. Andres Di Leoni Ferrari</strong><br>Médico · CRM-RS 30226 · RQE 18936 · RQE 22158</p><p><a href="index.html">Página inicial</a> · <a href="conteudos.html">Conteúdos</a> · <a href="privacidade.html">Privacidade</a></p></div></footer>
+<script>
+(function () {
+  var f = document.getElementById('quiz'), res = document.getElementById('resultado'), erro = document.getElementById('quiz-erro');
+  var sel = document.getElementById('esporte'), outro = document.getElementById('esporte-outro');
+  var sinais = f.querySelectorAll('[name=sinal]'), nenhum = f.querySelector('[data-nenhum]');
+  var steps = [].slice.call(f.querySelectorAll('fieldset')), i = 0, timer;
+  var voltar = document.getElementById('voltar'), avancar = document.getElementById('avancar'), enviar = document.getElementById('enviar');
+
+  // Uma pergunta por tela (sem JS, aparecem todas juntas)
+  f.classList.add('is-steps');
+  f.querySelector('.quiz-prog').hidden = false;
+  steps.forEach(function (s) { s.querySelector('legend').tabIndex = -1; });
+
+  function respondido(k) { return steps[k].contains(sel) ? !!sel.value : !!steps[k].querySelector('input:checked'); }
+  function ir(k, foco) {
+    clearTimeout(timer); i = k; erro.hidden = true;
+    steps.forEach(function (s, j) { s.hidden = j !== k; });
+    voltar.hidden = k === 0; avancar.hidden = k === steps.length - 1; enviar.hidden = k !== steps.length - 1;
+    document.getElementById('quiz-passo').textContent = 'Pergunta ' + (k + 1) + ' de ' + steps.length;
+    document.getElementById('quiz-bar').style.width = (k + 1) / steps.length * 100 + '%';
+    if (f.getBoundingClientRect().top < 0) f.scrollIntoView({ block: 'start' });
+    if (foco !== false) steps[k].querySelector('legend').focus({ preventScroll: true });
+  }
+  function proximo() { if (!respondido(i)) { erro.hidden = false; return; } ir(i + 1); }
+
+  avancar.addEventListener('click', proximo);
+  voltar.addEventListener('click', function () { ir(i - 1); });
+  // Toque numa opção já avança para a próxima pergunta
+  f.addEventListener('change', function (e) {
+    var t = e.target;
+    if (t.type === 'radio' || (t === sel && sel.value && sel.value !== 'outro')) { erro.hidden = true; clearTimeout(timer); timer = setTimeout(proximo, 260); }
+  });
+
+  sel.addEventListener('change', function () { outro.hidden = sel.value !== 'outro'; if (!outro.hidden) outro.focus(); });
+  // "Nenhum destes" é exclusivo
+  sinais.forEach(function (c) {
+    c.addEventListener('change', function () {
+      if (!c.checked) return;
+      sinais.forEach(function (o) { if ((c === nenhum) !== (o === nenhum)) o.checked = false; });
+    });
+  });
+
+  // Primeiro que bate vence, nesta ordem
+  function perfil(r) {
+    if (r.sinais) return 'alerta';
+    if (r.idade === 'menor') return 'menor';
+    if (r.comp === 'amador' || r.comp === 'federado') return 'compete';
+    if (r.comp === 'pretende') return 'vai-competir';
+    if (r.idade === '35' || r.idade === '50') return '35';
+    if (r.nivel === 'comecando' || r.nivel === 'leve') return 'comecando';
+    return 'ativo';
+  }
+
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    for (var k = 0; k < steps.length; k++) if (!respondido(k)) { ir(k); erro.hidden = false; return; }
+    var d = new FormData(f), marcados = d.getAll('sinal');
+    var p = perfil({ idade: d.get('idade'), nivel: d.get('nivel'), comp: d.get('comp'), sinais: marcados.some(function (v) { return v !== 'nenhum'; }) });
+    var g = sel.value === 'outro' ? 'outras' : sel.selectedOptions[0].parentElement.getAttribute('data-g');
+    res.querySelectorAll('[data-perfil]').forEach(function (s) { s.hidden = s.getAttribute('data-perfil') !== p; });
+    res.querySelectorAll('[data-grupo]').forEach(function (s) { s.hidden = s.getAttribute('data-grupo') !== g; });
+    var nome = sel.value === 'outro' ? outro.value.trim() : sel.value;
+    document.getElementById('res-esporte').textContent = nome ? 'No seu esporte: ' + nome : 'No seu esporte';
+    f.hidden = true; res.hidden = false;
+    window.scrollTo(0, 0);
+    res.querySelector('[data-perfil="' + p + '"] h2').focus();
+  });
+
+  document.getElementById('refazer').addEventListener('click', function () {
+    f.reset(); outro.hidden = true; res.hidden = true; f.hidden = false; ir(0);
+  });
+
+  ir(0, false);
+})();
+</script>
+</body>
+</html>

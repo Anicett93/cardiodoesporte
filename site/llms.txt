@@ -36,4 +36,5 @@ O conteúdo do site é informativo e não substitui a consulta médica.
 ## Outras páginas
 
 - [Página inicial](https://SITE_URL/)
+- [Preciso de um cardiologista para treinar?](https://SITE_URL/preciso-de-avaliacao.html): questionário de 5 perguntas (idade, rotina, competição, esporte e sinais de alerta) que indica quando fazer a avaliação cardiológica e por quê.
 - [Aviso de privacidade](https://SITE_URL/privacidade.html)

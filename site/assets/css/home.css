@@ -97,3 +97,4 @@ h1 { margin: 18px 0 0; font-weight: inherit; }
   .hud-row b { font-size: 1.05rem; }
   .scroll-cue { display: none; }
 }
+@media (min-width: 760px) { .fold-1 .quiz-teaser { position: absolute; z-index: 2; right: var(--gutter); top: calc(100svh - 88px); translate: 0 -100%; max-width: 400px; margin: 0; } }
