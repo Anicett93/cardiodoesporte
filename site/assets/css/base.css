@@ -125,6 +125,11 @@ img { max-width: 100%; }
 .card:hover .thumb img { transform: scale(1.04); }
 .card h3 { margin: 14px 0 0; font: 700 1.2rem/1.15 var(--font-display); font-stretch: 85%; }
 .card p { margin: 6px 0 0; font-size: .92rem; line-height: 1.55; color: var(--ink-2); }
+.card.is-soon .thumb { position: relative; }
+.card.is-soon .thumb img { filter: grayscale(1) contrast(.85) brightness(1.15); opacity: .5; }
+.card.is-soon:hover .thumb img { transform: none; }
+.card.is-soon h3, .card.is-soon p { color: var(--muted); }
+.soon { position: absolute; left: 12px; top: 12px; padding: 7px 10px; border-radius: 999px; background: var(--ink); color: var(--volt); font: 500 .66rem/1 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; }
 
 /* Questionário (preciso-de-avaliacao.html) */
 .quiz { margin-top: 40px; }

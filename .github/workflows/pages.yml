@@ -1,13 +1,17 @@
 name: Publicar site
 
+# Roda a cada push e todo dia às 09:00 UTC (06:00 em Brasília). O build.py só põe no ar os artigos
+# com "publicar:" <= hoje, então a fila de conteudo/*.md sai sozinha, sem ninguém mexer.
 on:
   push:
     branches: [main]
-    paths: ['site/**', '.github/workflows/pages.yml']
+    paths: ['site/**', 'conteudo/**', '.github/workflows/pages.yml']
+  schedule:
+    - cron: '0 9 * * *'
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -23,9 +27,22 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - run: python conteudo/build.py
+      - id: novo
+        run: git diff --quiet conteudo/publicados.txt && echo "mudou=0" >> "$GITHUB_OUTPUT" || echo "mudou=1" >> "$GITHUB_OUTPUT"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
+      # Artigo novo no ar: registra no repo (a atividade evita que o GitHub desligue o agendamento
+      # depois de 60 dias parado) e avisa Bing/Yandex/etc. pelo IndexNow. O Google lê o sitemap.
+      - if: steps.novo.outputs.mudou == '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publicado automaticamente: $(tail -1 conteudo/publicados.txt)" conteudo/publicados.txt
+          git push
+          python -c "import json,re;print(json.dumps({'host':'cardiodoesporte.com.br','key':'beee5e324ef0cff3380078601c467381','urlList':re.findall(r'<loc>(.*?)</loc>',open('_site/sitemap.xml').read())}))" \
+            | curl -sS -o /dev/null -w "IndexNow: %{http_code}\n" -H "Content-Type: application/json; charset=utf-8" -d @- https://api.indexnow.org/indexnow

@@ -26,15 +26,10 @@ O conteúdo do site é informativo e não substitui a consulta médica.
 
 ## Conteúdos
 
-- [Avaliação pré-participação: o check-up cardiológico do atleta](https://SITE_URL/avaliacao-pre-participacao-esportiva.html): o que entra na consulta, quando pedir exames e com que frequência repetir.
-- [Morte súbita no esporte: o que se sabe e como prevenir](https://SITE_URL/morte-subita-no-esporte.html): frequência, causas, sinais de alerta, reanimação e desfibrilador.
-- [Coração de atleta: quando a adaptação ao treino é normal](https://SITE_URL/coracao-de-atleta.html): alterações esperadas no eletrocardiograma e no ecocardiograma e diferenciação com cardiomiopatia.
-- [Teste ergoespirométrico: VO2 máximo e zonas de treino](https://SITE_URL/teste-ergoespirometrico.html): o que o exame mede, preparo e uso dos limiares ventilatórios.
-- [Arritmias no atleta](https://SITE_URL/arritmias-no-atleta.html): palpitações, extrassístoles, fibrilação atrial no treino de resistência e quando investigar.
-- [Retorno ao esporte depois de miocardite](https://SITE_URL/retorno-ao-esporte-miocardite.html): afastamento, exames de liberação e estudos com atletas após a COVID-19.
+<!--CONTEUDOS-->
 
 ## Outras páginas
 
-- [Página inicial](https://SITE_URL/)
-- [Preciso de um cardiologista para treinar?](https://SITE_URL/preciso-de-avaliacao.html): questionário de 5 perguntas (idade, rotina, competição, esporte e sinais de alerta) que indica quando fazer a avaliação cardiológica e por quê.
-- [Aviso de privacidade](https://SITE_URL/privacidade.html)
+- [Página inicial](https://cardiodoesporte.com.br/)
+- [Preciso de um cardiologista para treinar?](https://cardiodoesporte.com.br/preciso-de-avaliacao.html): questionário de 5 perguntas (idade, rotina, competição, esporte e sinais de alerta) que indica quando fazer a avaliação cardiológica e por quê.
+- [Aviso de privacidade](https://cardiodoesporte.com.br/privacidade.html)

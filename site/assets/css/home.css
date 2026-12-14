@@ -28,8 +28,10 @@ h1 { margin: 18px 0 0; font-weight: inherit; }
 .who { margin-top: 26px; display: flex; align-items: center; gap: 16px; }
 .cfm { margin: 0; font-size: .84rem; line-height: 1.55; color: var(--muted); }
 .cfm strong { color: var(--ink); font-weight: 600; }
-.portrait { margin: 0; flex: none; width: 92px; }
-.portrait .placeholder, .portrait img { aspect-ratio: 4/5; width: 100%; border-radius: 14px; font-size: .58rem; object-fit: cover; }
+.portrait { margin: 0; flex: none; width: clamp(112px, 12vw, 156px); position: relative; }
+.portrait::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: -6px; height: 6px; border-radius: 0 0 10px 10px; background: var(--volt); }
+.who { gap: 22px; }
+.portrait .placeholder, .portrait img { aspect-ratio: 4/5; width: 100%; height: auto; display: block; border-radius: 14px; font-size: .58rem; object-fit: cover; }
 
 .steps { list-style: none; margin: 34px 0 0; padding: 0; counter-reset: s; }
 .steps li { display: grid; grid-template-columns: 56px 1fr; gap: 14px; padding: 20px 0; border-top: 1px solid var(--line); }
