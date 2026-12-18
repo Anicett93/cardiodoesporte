@@ -132,7 +132,7 @@ def foot():
     return f"""<footer class="foot">
   <div class="foot-inner">
     <p><strong>{AUTOR}</strong><br>{CFM}<br>Hospital São Lucas da PUCRS · Av. Ipiranga, 6690 · Porto Alegre, RS</p>
-    <p>Conteúdo informativo. Não substitui consulta médica.<br><a href="conteudos.html">Conteúdos</a> · <a href="privacidade.html">Privacidade</a></p>
+    <p>Conteúdo informativo. Não substitui consulta médica.<br><a href="conteudos.html">Conteúdos</a> · <a href="privacidade.html">Privacidade</a> · Parceiro: <a href="https://pulsemd.com.br/" target="_blank" rel="noopener">PulseMD</a>, monitorização cardíaca em casa</p>
   </div>
 </footer>"""
 
